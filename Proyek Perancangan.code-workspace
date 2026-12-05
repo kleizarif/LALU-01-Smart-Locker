@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "Proyek Perancangan LALU-01",
+			"path": "."
+		},
+		{
+			"name": "Tes ESP32-CAM",
+			"path": "../Tes ESP32-CAM"
+		}
+	],
+	"settings": {}
+}
