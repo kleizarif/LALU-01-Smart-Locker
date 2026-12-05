@@ -1,6 +1,6 @@
 # LALU-01 Smart Locker
 
-> **Sistem Loker Helm Pintar Berbasis Scan QR KTM (Dual ESP32 & IoT Live Dashboard)**
+> **Sistem Loker Helm Pintar Berbasis Scan QR KTM (ESP32 & ESP32-CAM + IoT Live Dashboard)**
 
 ![Platform](https://img.shields.io/badge/Platform-ESP32%20%7C%20ESP32--CAM-blue)
 ![Framework](https://img.shields.io/badge/Framework-Arduino%20(PlatformIO)-00979D)
